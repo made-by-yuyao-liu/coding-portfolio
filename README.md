@@ -59,11 +59,6 @@ Supporting faculty research on whether BDCs more exposed to the COVID shock shif
 - **Collateral Measures:** Crosswalked redeployability (Kim & Kung), liquidation value (Kermani & Ma) and tangibility (BEA Fixed Assets, Braun) to 600+ BEA industries.
 
 
-### Other Projects
-- [Beyond Meat Case Report](./projects/beyond-meat-case-report.pdf)
-- [Barilla Case Report](./projects/barilla-case-report.pdf)
-- [Zara Case Report](./projects/zara-case-report.pdf)
-
 ## Contact
 - **LinkedIn:** [Cindy Liu](https://www.linkedin.com/in/-cindy-liu)
 - **Email:** [cindylyy26@gmail.com](mailto:cindylyy26@gmail.com)
